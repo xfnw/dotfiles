@@ -124,8 +124,8 @@ Irssi::signal_add('redir skline-testmask', sub {
     my $out = "skline mask \2$mask\2 matches \2$affected\2 users";
     Irssi::active_win->print($out);
 
-    Irssi::gui_input_set delete $WAIT_TESTMASK{casefold $mask};
-    Irssi::gui_input_set_pos 0;
+    Irssi::gui_input_set(delete $WAIT_TESTMASK{casefold $mask});
+    Irssi::gui_input_set_pos(0);
 });
 
 Irssi::signal_add('redir skline-etrace', sub {
