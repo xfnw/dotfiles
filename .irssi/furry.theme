@@ -177,7 +177,7 @@ abstracts = {
   ctcp = "%g$*%n";
 
   # wallops
-  wallop = "%W$*%n:";
+  wallop = "%WWALLOPS $1-%n:";
   wallop_nick = "%n$*";
   wallop_action = "%W* %n$*";
 
