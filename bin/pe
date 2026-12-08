@@ -1,0 +1,12 @@
+#!/bin/sh
+
+set -eu
+
+temp="$(mktemp)"
+trap 'rm "$temp"' EXIT
+
+curl > "$temp" "$@"
+
+"${EDITOR:-vim}" "$temp"
+
+curl -X PUT --data-binary "@$temp" "$@"
