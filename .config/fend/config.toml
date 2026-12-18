@@ -23,3 +23,15 @@ definition = "20 minutes"
 singular = "ud"
 definition = "1 u ld"
 attribute = "allow-short-prefix"
+
+[[custom-units]]
+singular = "fox"
+plural = "foxes"
+definition = "unitless"
+attribute = "allow-long-prefix"
+
+[[custom-units]]
+singular = "paw"
+plural = "paws"
+definition = "1 foot"
+attribute = "allow-long-prefix"
