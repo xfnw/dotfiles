@@ -77,7 +77,11 @@
  '(org-capture-templates
    '(("e" "Entry" entry (file "") "* %?\12%i\12%u\12%a" :empty-lines 1)
      ("t" "Task" entry (file+olp "" "Tasks")
-      "* TODO %?\12%i\12%u\12%a" :empty-lines 1)))
+      "* TODO %?\12%i\12%u\12%a" :empty-lines 1)
+     ("d" "Diary entry" plain
+      (file
+       (lambda nil (format-time-string "~/org/diary/%Y/%m/%d.org")))
+      nil :unnarrowed t)))
  '(org-default-notes-file "~/org/notes.org")
  '(org-export-backends '(ascii html icalendar latex md rfc texinfo typst))
  '(org-footnote-define-inline t)
